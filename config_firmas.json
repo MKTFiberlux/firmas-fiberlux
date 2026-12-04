@@ -209,13 +209,13 @@
             "campo": "direccion",
             "etiqueta": "Dirección",
             "icono": "assets/icons/direccion.png",
-            "default": "Av. Pardo 513, Miraflores - Lima",
+            "default": "Av. José Pardo 513, Miraflores - Lima",
             "texto_fijo": "",
             "activo": true,
             "editable": true,
             "envolver": {
               "activo": true,
-              "max_ancho_px": 239,
+              "max_ancho_px": 254,
               "max_lineas": 2
             }
           }
@@ -368,7 +368,7 @@
             "campo": "direccion",
             "etiqueta": "Dirección",
             "icono": "assets/icons/direccion.png",
-            "default": "Av. Pardo 513, Miraflores - Lima",
+            "default": "Av. José Pardo 513, Miraflores - Lima",
             "texto_fijo": "",
             "activo": true,
             "editable": true,
@@ -691,7 +691,7 @@
             "campo": "direccion",
             "etiqueta": "Dirección",
             "icono": "assets/icons/direccion.png",
-            "default": "Av. Pardo 513, Miraflores - Lima",
+            "default": "Av. José Pardo 513, Miraflores - Lima",
             "texto_fijo": "",
             "activo": true,
             "editable": true,
